@@ -4,7 +4,7 @@ Discord: https://discord.gg/HZ9zN9SS
 
 ## Themen
 
-* Python (best practices, dataclasses, decorators, generators): Jan, Karoline
+* Python (best practices, dataclasses, decorators, generators, list comprehension, abstract classes (ABC), @abstractmethod, @classmethod, @property): Jan, Karoline
 * Git (branching, committing, merging): Viktor
 * Github (pull requests, issues, development strategies (in terms of how to work with branches)): Simon
 * tools for linting, formatting (ruff) + [Github Actions](https://github.com/features/actions) + bots (e.g. [coderabbitai](https://coderabbit.ai/), release-please): Sascha
